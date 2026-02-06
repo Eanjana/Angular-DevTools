@@ -1,0 +1,21 @@
+.card {
+  padding: 16px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  max-width: 300px;
+  margin: auto;
+  text-align: center;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+  background-color: rgb(0, 166, 255);
+  border-radius: 8px;
+  border: none;
+
+  &:hover{
+  background-color: rgb(64, 178, 240);
+  }
+}
